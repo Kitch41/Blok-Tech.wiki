@@ -1,7 +1,7 @@
 # Concept 
 * [Ideas & Concept](https://github.com/Kitch41/Project-Tech/wiki/Ideas-&-Concept)
 * [Target Audience](https://github.com/Kitch41/Project-Tech/wiki/Target-Audience)
-* Job story's
+* [Job Story's](https://github.com/Kitch41/Project-Tech/wiki/Job-Story's)
 * Requirements
 * Design & Styling
 * Wireframes
