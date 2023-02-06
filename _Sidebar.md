@@ -1,6 +1,6 @@
 # Concept 
 * [Ideas & Concept](https://github.com/Kitch41/Project-Tech/wiki/Ideas-&-Concept)
-* My target audience
+* [Target Audience](https://github.com/Kitch41/Project-Tech/wiki/Target-Audience)
 * Job story's
 * Requirements
 * Design & Styling
