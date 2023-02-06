@@ -1,5 +1,4 @@
-Concept
-***
+Concept ***
 
 * My ideas and concept
 * My target audience
