@@ -1,6 +1,6 @@
 # Project-Tech
 ### Concept
-* PT-Getting Started
+* [PT-Getting Started](https://github.com/Kitch41/Blok-Tech/wiki/PT-Getting-Started)
 * [Ideas & Concept](https://github.com/Kitch41/Project-Tech/wiki/Ideas-&-Concept)
 * [Target Audience](https://github.com/Kitch41/Project-Tech/wiki/Target-Audience)
 * [Job Story's](https://github.com/Kitch41/Project-Tech/wiki/Job-Story's)
