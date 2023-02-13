@@ -1,3 +1,3 @@
-Welkom bij de Project-Tech wiki!
+Welcome to the project tech wiki!
 
-Gebruik de rechter sidebar om te navigeren!
+Use the navigation bar to the right to browse the wiki.
