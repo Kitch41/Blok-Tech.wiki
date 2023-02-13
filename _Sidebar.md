@@ -1,6 +1,6 @@
 # Project-Tech
 ### Concept
-* Getting Started
+* PT-Getting Started
 * [Ideas & Concept](https://github.com/Kitch41/Project-Tech/wiki/Ideas-&-Concept)
 * [Target Audience](https://github.com/Kitch41/Project-Tech/wiki/Target-Audience)
 * [Job Story's](https://github.com/Kitch41/Project-Tech/wiki/Job-Story's)
@@ -9,7 +9,7 @@
 * Wireframes
 
 # Back-end
-* Getting Started
+* BE-Getting Started
 
 # Front-end
-* Getting Started
+* FE-Getting Started
