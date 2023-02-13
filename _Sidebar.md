@@ -5,7 +5,7 @@
 * [Target Audience](https://github.com/Kitch41/Project-Tech/wiki/Target-Audience)
 * [Job Story's](https://github.com/Kitch41/Project-Tech/wiki/Job-Story's)
 * Requirements
-* Design & Styling
+* [Design & Styling](https://github.com/Kitch41/Blok-Tech/wiki/Design-&-Styling)
 * Wireframes
 
 # Back-end
