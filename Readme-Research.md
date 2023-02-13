@@ -1,0 +1,1 @@
+Ik heb een aantal readme's onderzocht en hier kwamen een aantal dingen uit vandaan.
