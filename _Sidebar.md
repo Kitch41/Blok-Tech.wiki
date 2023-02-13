@@ -8,11 +8,11 @@
 * [Design & Styling](https://github.com/Kitch41/Blok-Tech/wiki/Design-&-Styling)
 * [Wireframes](https://github.com/Kitch41/Blok-Tech/wiki/Wireframes)
 
+### Research
+* [Readme-Research](https://github.com/Kitch41/Blok-Tech/wiki/Readme-Research)
+
 # Back-end
 * [BE-Getting Started](https://github.com/Kitch41/Blok-Tech/wiki/BE-Getting-Started)
 
 # Front-end
 * [FE-Getting Started](https://github.com/Kitch41/Blok-Tech/wiki/FE-Getting-Started)
-
-### Research
-* [Readme-Research](https://github.com/Kitch41/Blok-Tech/wiki/Readme-Research)
