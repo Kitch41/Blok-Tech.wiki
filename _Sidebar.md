@@ -8,6 +8,12 @@
 * [Design & Styling](https://github.com/Kitch41/Blok-Tech/wiki/Design-&-Styling)
 * [Interface](https://github.com/Kitch41/Blok-Tech/wiki/Interface)
 
+### Configuration
+* [Version Control](https://github.com/Kitch41/Project-Tech/wiki/Version-Control)
+* [Local Dev Environment](https://github.com/Kitch41/Blok-Tech/wiki/Local-Dev-Environment)
+* [Linters & Standard](https://github.com/Kitch41/Blok-Tech/wiki/Linters-&-Standards)
+* [Deployment](https://github.com/Kitch41/Blok-Tech/wiki/Deployment)
+
 ### Research
 * [Readme-Research](https://github.com/Kitch41/Blok-Tech/wiki/Readme-Research)
 
