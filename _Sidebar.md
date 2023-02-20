@@ -25,3 +25,6 @@
 
 ### Research
 * [Readme-Research](https://github.com/Kitch41/Blok-Tech/wiki/Readme-Research)
+* [Git-Research](https://github.com/Kitch41/Blok-Tech/wiki/Git-Research)
+* [CLI-Research](https://github.com/Kitch41/Blok-Tech/wiki/CLI-Research)
+* [Markdown-Research](https://github.com/Kitch41/Blok-Tech/wiki/Markdown-Research)
