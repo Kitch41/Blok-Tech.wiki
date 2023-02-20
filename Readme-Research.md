@@ -1,3 +1,4 @@
-Ik heb een aantal readme's onderzocht en hier kwamen een aantal dingen uit vandaan.
+I've researched a few readme's of some popular github pages and this is what i found:
 
-Elke readme heeft een setup, usage, contributors, bugs en features
+* Every readme has a setup, usage, contributors, bugs and features page.
+* The readme's are usually there to inform the users of how to operate their github files.
