@@ -14,3 +14,5 @@ The keywords i used to get my inspiration are:
 
 From this i found a style i would love to create, here are some photo's
 
+![Color scheme Inspiration](https://www.google.com/url?sa=i&url=https%3A%2F%2F99designs.com%2Finspiration%2Fwebsites%2Fgame&psig=AOvVaw0cRaaPZdsS3nqXBa5ngp_Z&ust=1676975948997000&source=images&cd=vfe&ved=0CBAQjRxqGAoTCODw07D0o_0CFQAAAAAdAAAAABC-AQ)
+![Sidebar inspiration](https://www.google.com/url?sa=i&url=https%3A%2F%2Fdribbble.com%2Ftags%2Fgaming_website&psig=AOvVaw0cRaaPZdsS3nqXBa5ngp_Z&ust=1676975948997000&source=images&cd=vfe&ved=0CBAQjRxqGAoTCODw07D0o_0CFQAAAAAdAAAAABDIAQ)
