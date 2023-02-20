@@ -1,6 +1,6 @@
 # Project-Tech
 ### Concept
-* [Ideas & Concept](https://github.com/Kitch41/Project-Tech/wiki/Ideas-&-Concept)
+* [Ideas & Concept](https://github.com/Kitch41/Project-Tech/wiki/Ideas-&-Concept)-
 * [Target Audience](https://github.com/Kitch41/Project-Tech/wiki/Target-Audience)
 * [Job Story's](https://github.com/Kitch41/Project-Tech/wiki/Job-Story's)-
 * [Requirements](https://github.com/Kitch41/Blok-Tech/wiki/Requirements)
