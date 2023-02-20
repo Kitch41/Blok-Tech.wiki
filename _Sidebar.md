@@ -6,7 +6,7 @@
 * [Job Story's](https://github.com/Kitch41/Project-Tech/wiki/Job-Story's)
 * [Requirements](https://github.com/Kitch41/Blok-Tech/wiki/Requirements)
 * [Design & Styling](https://github.com/Kitch41/Blok-Tech/wiki/Design-&-Styling)
-* [Wireframes](https://github.com/Kitch41/Blok-Tech/wiki/Wireframes)
+* [Interface](https://github.com/Kitch41/Blok-Tech/wiki/Interface)
 
 ### Research
 * [Readme-Research](https://github.com/Kitch41/Blok-Tech/wiki/Readme-Research)
