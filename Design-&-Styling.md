@@ -14,4 +14,7 @@ The keywords i used to get my inspiration are:
 
 From this i found a style i would love to create, here are some photo's
 
-[[https://github.com/Kitch41/Blok-Tech/blob/main/Wiki-Images/Inspo-1.jpeg|alt=Color inspiration]]
+
+![inspo-sidebar](https://user-images.githubusercontent.com/91873549/220085468-dd44bbe9-99df-43dc-9a81-bc86bb6d95e1.jpeg)
+
+![Inspo-1](https://user-images.githubusercontent.com/91873549/220085499-80a35a22-9d6a-49bb-b0cf-892421c3bc48.jpeg)
