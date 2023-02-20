@@ -7,3 +7,10 @@ the look and feel i'm going to go with is a bit futuristic, but im going to try 
 i have chosen to start my webpage in desktop only, because gamers tend to use their PC as their primary device, and i would like the communicating to happen through discord or skype, which is generally used by gamers on their Desktop.
 
 ## Inspiration
+
+for my webpage im going to get some inspiration from the internet.
+The keywords i used to get my inspiration are:
+"Webpage Game Style" "Game Website" "Game Style"
+
+From this i found a style i would love to create, here are some photo's
+
