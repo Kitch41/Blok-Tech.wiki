@@ -1,4 +1,4 @@
-# How to view this Wiki
+## How to view this Wiki
 
 Welcome to the Game Buddy wiki!
 
