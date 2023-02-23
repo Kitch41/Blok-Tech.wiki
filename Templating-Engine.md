@@ -1,1 +1,1 @@
-d
+I did some research to find the templating engine that fit me the best. After looking through a bunch of pages, like handlebars and ejs i decided i was gonna go with ejs since most people also recommended this one.
