@@ -1,5 +1,14 @@
-## How to view this Wiki
+## Description
 
-Welcome to the Game Buddy wiki!
+## Job Story
 
-Use the navigation bar to the right to browse the wiki.
+## The Application
+
+## Status
+
+## Getting Started
+
+In this project, I used node and NPM to install packages.
+To install all the packages registered in the package.json file run the code below after downloading this project.
+
+`$ npm install`
