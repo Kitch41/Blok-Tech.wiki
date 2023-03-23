@@ -16,8 +16,6 @@
 
 ### Client Side
 * [Progressive Enhancement](https://github.com/Kitch41/Blok-Tech/wiki/Progressive-Enhancement)-
-* [API's Research](https://github.com/Kitch41/Blok-Tech/wiki/API's-Research)-
-* [Client-side Component](https://github.com/Kitch41/Blok-Tech/wiki/Client-side-Component)-
 
 ### Research
 * [Readme-Research](https://github.com/Kitch41/Blok-Tech/wiki/Readme-Research)-
