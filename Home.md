@@ -44,7 +44,6 @@ Dependencies
 * [mongodb](https://www.npmjs.com/package/mongodb)
 * [slug](https://www.npmjs.com/package/slug)
 * [multer](https://www.npmjs.com/package/multer)
-* [lodash](https://www.npmjs.com/package/lodash)
 * [mongoose](https://www.npmjs.com/package/mongoose)
 
 I also used the following packages while coding:
