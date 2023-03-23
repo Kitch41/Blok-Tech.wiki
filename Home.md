@@ -88,7 +88,7 @@ I used a MIT license since this one seemed most appropriate for the app i'm tryi
 
 ### Resources
 
-Here are all the resources i used for this project:
+Here are most of the resources i used for this project(some i didn't add while i was coding because i forgot):
 
 **Images**
 
