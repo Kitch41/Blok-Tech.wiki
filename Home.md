@@ -1,10 +1,29 @@
 ## Description
 
+Game Buddy is a matching app that will find you your ultimate gaming friend. With this app you'll never have to search endlessly through those lfg(Looking for Group) pages for the right people to be your game buddy's. With Game Buddy you can add your favorite games and rank to your profile and based on that you will be matched with people that like the same games and are around the same rank as you. isn't that awesome!
+
 ## Job Story
 
+**When** I'm lonely at home playing some videogames by myself.
+**I** want to find people who play the same games as me and like to play with me.
+**So** we can play games together and become Game Buddy's
+
 ## The Application
+![profile page snip](https://user-images.githubusercontent.com/91873549/227150816-78301f9d-075e-4eb4-b964-c6b775b1c11d.PNG)
+![profile edit snip](https://user-images.githubusercontent.com/91873549/227150854-e2415bd7-0b55-41a5-9211-b18aea075a38.PNG)
+
 
 ## Status
+
+at this time im still working on my matching app, here are my goals:
+
+* Creating a working profile edit function; **Must have, Done**
+* A registration form that creates users in a database; **Could have, Not Done**
+* User profiles; **Could Have, Not Done**
+* Ability to change a user's profile; **Must Have, Done**
+* The application should be accessible; **Should have, Not Done**
+* Dynamic pages that are rendered by templating and data from the database; **Must have, DONE**
+
 
 ## Getting Started
 
