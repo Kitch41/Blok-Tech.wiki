@@ -1,8 +1,13 @@
-After creating the job story's i decided to write up a few requirements this webpage is going to need, i came up with a few i am definately going to need:
+My App ofcourse needs some requirements, Some set by school and some i set myself. Here are the Requirements
 
-* simplistic in use yet advanced if the user chooses so.
 * Fully editable. your profile and game preferences change over time, and so should your profile.
+* It Uses a Database to retrieve and save data
+* The app uses a templating engine to render views and partials
+* It uses a webserver with node and proper routing
+* It uses progressive enhancement
+* It runs without error's
 
 
 
-there will be more requirements as i get along with building the website.
+
+there will be more requirements as i get along with building the webapp.
