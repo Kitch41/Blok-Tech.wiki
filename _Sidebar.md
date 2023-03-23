@@ -1,13 +1,13 @@
 # Project-Tech
 ### Concept
-* [Ideas & Concept](https://github.com/Kitch41/Project-Tech/wiki/Ideas-&-Concept)-
+* [Ideas & Concept](https://github.com/Kitch41/Project-Tech/wiki/Ideas-&-Concept)
 * [Target Audience](https://github.com/Kitch41/Project-Tech/wiki/Target-Audience)
-* [Job Story's](https://github.com/Kitch41/Project-Tech/wiki/Job-Story's)-
+* [Job Story's](https://github.com/Kitch41/Project-Tech/wiki/Job-Story's)
 * [Requirements](https://github.com/Kitch41/Blok-Tech/wiki/Requirements)
 * [Design & Styling](https://github.com/Kitch41/Blok-Tech/wiki/Design-&-Styling)
 
 ### Configuration
-* [Version Control](https://github.com/Kitch41/Project-Tech/wiki/Version-Control)-
+* [Version Control](https://github.com/Kitch41/Project-Tech/wiki/Version-Control)
 * [Local Dev Environment](https://github.com/Kitch41/Blok-Tech/wiki/Local-Dev-Environment)-
 * [Linters & Standard](https://github.com/Kitch41/Blok-Tech/wiki/Linters-&-Standards)-
 * [Deployment](https://github.com/Kitch41/Blok-Tech/wiki/Deployment)-
