@@ -9,8 +9,7 @@
 ### Configuration
 * [Version Control](https://github.com/Kitch41/Project-Tech/wiki/Version-Control)
 * [Local Dev Environment](https://github.com/Kitch41/Blok-Tech/wiki/Local-Dev-Environment)-
-* [Linters & Standard](https://github.com/Kitch41/Blok-Tech/wiki/Linters-&-Standards)-
-* [Deployment](https://github.com/Kitch41/Blok-Tech/wiki/Deployment)-
+* [Linters & Standard](https://github.com/Kitch41/Blok-Tech/wiki/Linters-&-Standards)
 
 ### Server Side
 * [Templating Engine](https://github.com/Kitch41/Blok-Tech/wiki/Templating-Engine)-
