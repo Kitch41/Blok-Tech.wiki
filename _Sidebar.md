@@ -5,7 +5,6 @@
 * [Job Story's](https://github.com/Kitch41/Project-Tech/wiki/Job-Story's)-
 * [Requirements](https://github.com/Kitch41/Blok-Tech/wiki/Requirements)
 * [Design & Styling](https://github.com/Kitch41/Blok-Tech/wiki/Design-&-Styling)
-* [Interface](https://github.com/Kitch41/Blok-Tech/wiki/Interface)-
 
 ### Configuration
 * [Version Control](https://github.com/Kitch41/Project-Tech/wiki/Version-Control)-
