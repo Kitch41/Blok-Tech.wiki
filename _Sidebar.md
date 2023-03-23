@@ -11,8 +11,7 @@
 * [Linters & Standard](https://github.com/Kitch41/Blok-Tech/wiki/Linters-&-Standards)
 
 ### Server Side
-* [Templating Engine](https://github.com/Kitch41/Blok-Tech/wiki/Templating-Engine)-
-* [Application Structure](https://github.com/Kitch41/Blok-Tech/wiki/Application-Structure)-
+* [Templating Engine](https://github.com/Kitch41/Blok-Tech/wiki/Templating-Engine)
 * [Database Structure](https://github.com/Kitch41/Blok-Tech/wiki/Database-Structure)-
 
 ### Client Side
