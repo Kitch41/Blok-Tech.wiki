@@ -1,3 +1,5 @@
 # Commiting
 
-I Try to commit everytime i get something done, and then when i finish for the day i push everything to github. then whenever i want to start again i pull again so i can work on different devices, since i like working on my desktop with 3 screens.
+I Thought of how i was going to be utilizing version control, and at the end of the day i ended up coming to the conclusion that i was going to commit as often as possible, this way when an error does occur i would be able to revert to a previous save without the loss of a days work. So i committed everytime i got something to work.
+
+at the beginning it was a lot more often than when i got a bit further into the project, because at the end it was a lot harder to get code to work.
