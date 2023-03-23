@@ -1,1 +1,1 @@
-s
+As for progressive enhancement i think i did pretty well. I used minimal extra Javascript. so the only javascript i used is the server.js file. which is the basis of my whole webapp. this way it is more accesible to multiple browsers and operating systems
