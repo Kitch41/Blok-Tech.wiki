@@ -12,13 +12,13 @@
 
 ### Server Side
 * [Templating Engine](https://github.com/Kitch41/Blok-Tech/wiki/Templating-Engine)
-* [Database Structure](https://github.com/Kitch41/Blok-Tech/wiki/Database-Structure)-
+* [Database Structure](https://github.com/Kitch41/Blok-Tech/wiki/Database-Structure)
 
 ### Client Side
-* [Progressive Enhancement](https://github.com/Kitch41/Blok-Tech/wiki/Progressive-Enhancement)-
+* [Progressive Enhancement](https://github.com/Kitch41/Blok-Tech/wiki/Progressive-Enhancement)
 
 ### Research
-* [Readme-Research](https://github.com/Kitch41/Blok-Tech/wiki/Readme-Research)-
-* [Git-Research](https://github.com/Kitch41/Blok-Tech/wiki/Git-Research)-
-* [CLI-Research](https://github.com/Kitch41/Blok-Tech/wiki/CLI-Research)-
-* [Markdown-Research](https://github.com/Kitch41/Blok-Tech/wiki/Markdown-Research)-
+* [Readme-Research](https://github.com/Kitch41/Blok-Tech/wiki/Readme-Research)
+* [Git-Research](https://github.com/Kitch41/Blok-Tech/wiki/Git-Research)
+* [CLI-Research](https://github.com/Kitch41/Blok-Tech/wiki/CLI-Research)
+* [Markdown-Research](https://github.com/Kitch41/Blok-Tech/wiki/Markdown-Research)
