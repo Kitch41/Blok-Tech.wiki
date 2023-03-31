@@ -70,6 +70,8 @@ as for linters i tried to use EJSLint for a while but nothing worked so i just w
 
 besides prettier i also tried ESlint and used the settings based on my project.
 
+* [ESLint](https://www.npmjs.com/package/eslint)
+
 ### Wireframes
 ![Profile Page](https://user-images.githubusercontent.com/91873549/227161869-bf33873d-aa5d-46c4-8137-02fe040df3d9.png)
 ![Edit Page](https://user-images.githubusercontent.com/91873549/227161879-80efb3d4-bfa4-4fe0-92ee-aa50061425c5.png)
