@@ -6,6 +6,7 @@ My App ofcourse needs some requirements, Some set by school and some i set mysel
 * It uses a webserver with node and proper routing
 * It uses progressive enhancement
 * It runs without error's
+* It uses an API
 
 
 
