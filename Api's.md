@@ -13,3 +13,6 @@ with this i coded it so that it would display my own steam username into my webs
 ## Other Api's
 
 I looked into some other potential api's but decided not to use them afterwards. here are some:
+
+* Fortnite APi, Fortnite Stats Database ( requires API Key )
+* FREETOPLAY, Free-To-Play Games Database ( harder to use )
