@@ -1,6 +1,6 @@
-Here are all the sources i used in this project
+### Here are all the sources i used in this project
 
-### Learning how to write readme's and what has to be in them.
+Learning how to write readme's and what has to be in them.
 
 * https://www.freecodecamp.org/news/how-to-write-a-good-readme-file/
 
