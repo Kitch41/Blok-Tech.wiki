@@ -7,7 +7,7 @@ On [This Website](https://github.com/Kitch41/Blok-Tech/wiki/sources) website i l
 * How to add images to markdown
 * How to Write Headings
 * How to use dividers
-* How to write things **Bold** and _Italic_
+* How to write things **Bold** and *Italic*
 
 ### Syntax of Markdown
 
