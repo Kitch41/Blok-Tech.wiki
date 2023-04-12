@@ -1,6 +1,9 @@
 ## Progressive enhancement
 
-For progressive enhancement i didn't have to do very much. the only thing i had was an API so i had to make a fallback for it. the rest of my app doesnt have much clientside javascript so it doesn't need any progressive enhancement
+For progressive enhancement i didn't have to do very much. the only thing i had was an API so i had to make a fallback for it. the rest of my app doesnt have much clientside javascript so it doesn't need any progressive enhancement.
+
+Still i looked into what proper progressive enhancement looked like but there was too much information online to draw a good conclusion since every person said something a little different when it comes to Progressive Enhancement
+
 
 ### My Fix
 
