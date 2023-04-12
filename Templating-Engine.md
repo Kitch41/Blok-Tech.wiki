@@ -49,4 +49,4 @@ Cons:
 
 ## Conclusion
 
-After a little research EJS came up on top. I decided to use EJS because the people in my group mostly used EJS and in the research i did i found EJS a little easier to understand and install.
+After a large amount of research EJS came up on top. I decided to use EJS because the people in my group mostly used EJS and in the research i did i found EJS a little easier to understand and install.
