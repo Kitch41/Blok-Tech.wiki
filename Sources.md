@@ -38,6 +38,8 @@ Learning how to write readme's and what has to be in them.
 * https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
 * https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
 
+<br>Finding Public Api;s
+* https://github.com/public-apis/public-apis
 
 <br>Disclaimer,
 I might have missed some sources while coding but i tried to do my best and add all used sources here.
