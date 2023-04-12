@@ -19,6 +19,14 @@ How to use github in CLi
 
 * https://docs.github.com/en/github-cli/github-cli/quickstart
 
+The Basics of Markdown
+
+* https://www.markdownguide.org/
+
+The syntax of Markdown
+
+* https://www.markdownguide.org/basic-syntax/
+
 
 Disclaimer,
 I might have missed some sources while coding but i tried to do my best and add all used sources here.
