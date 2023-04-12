@@ -1,6 +1,6 @@
 ## My API
 
-I decided to use a simple Steam Database APi for my Feature. I will explain why now
+I decided to use a simple Steam Database APi for my Feature. I will explain why now,
 
 
 ## Research
