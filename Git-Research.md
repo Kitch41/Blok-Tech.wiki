@@ -2,8 +2,11 @@ I researched git only a little bit since i used it before on a project for schoo
 
 I first started looking at websites and videos i named [Here](https://github.com/Kitch41/Blok-Tech/wiki/sources) for a refresher. 
 
+### Basics of Git
+
 Some of the things i found out are:
 
 * How to use Github Desktop efficiently
 * How to make sure i don't corrupt or lose my progress by backing up regularly
 * How to use git in the Command line interface
+* Using Branches in github
