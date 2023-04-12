@@ -7,12 +7,17 @@ Learning how to write readme's and what has to be in them.
 Learning how to use Git
 
 * https://www.youtube.com/watch?v=HkdAHXoRtos
-
 * https://www.youtube.com/watch?v=iv8rSLsi1xo
-
 * https://www.youtube.com/watch?v=dlz6Qyp4ADE
 
-Learning how to use CLI
+How to use CLI
+
+* https://www.freecodecamp.org/news/how-to-use-the-cli-beginner-guide/
+* https://www.youtube.com/watch?v=Jfvg3CS1X3A
+
+How to use github in CLi
+
+* https://docs.github.com/en/github-cli/github-cli/quickstart
 
 
 Disclaimer,
