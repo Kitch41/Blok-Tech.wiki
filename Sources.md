@@ -4,7 +4,7 @@ Learning how to write readme's and what has to be in them.
 
 * https://www.freecodecamp.org/news/how-to-write-a-good-readme-file/
 
-Learning how to use 
+Learning how to use Git
 
 * https://www.youtube.com/watch?v=HkdAHXoRtos
 
@@ -12,6 +12,7 @@ Learning how to use
 
 * https://www.youtube.com/watch?v=dlz6Qyp4ADE
 
+Learning how to use CLI
 
 
 Disclaimer,
