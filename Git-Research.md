@@ -4,6 +4,8 @@ I first started looking at websites and videos i named [Here](https://github.com
 
 ### Basics of Git
 
+Git is the Facto Standard of version control. Because of this most experienced developers will already be comfortable and knowledgable with git. this helps a lot when you try to work together in a team.
+
 Some of the things i found out are:
 
 * How to use Github Desktop efficiently
