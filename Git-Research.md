@@ -12,3 +12,7 @@ Some of the things i found out are:
 * How to make sure i don't corrupt or lose my progress by backing up regularly
 * How to use git in the Command line interface
 * Using Branches in github
+
+## Why use Git
+
+Git is unmissable when working in a team. It helps by distributing the workflow and by using branches you can work with multiple people on one project at the same time as long as you communicate how you will be doing this.
