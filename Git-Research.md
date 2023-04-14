@@ -16,3 +16,5 @@ Some of the things i found out are:
 ### Why use Git
 
 Git is unmissable when working in a team. It helps by distributing the workflow and by using branches you can work with multiple people on one project at the same time as long as you communicate how you will be doing this.
+
+Also git is widely used. because of this there are plenty of guides and people who can help you along.
