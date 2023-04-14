@@ -89,40 +89,7 @@ I wanted to show you what setup i used for my visual studio code aswell,
 
 I used a MIT license since this one seemed most appropriate for the app i'm trying to make. and since its a school project i'm not concerned about people using my code for whatever purpose.
 
-### Resources
 
-Here are most of the resources i used for this project(some i didn't add while i was coding because i forgot):
-
-**Images**
-
-EJS Image in Readme
-https://blog.openreplay.com/serving-dynamic-html-using-embedded-javascript-ejs/
-
-
-**Resources on async / await**
-MDN. (2020, May 19). Making asynchronous programming easier with async and await.
-https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Async_await
-
-**EJS GUIDE**
-
-https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application
-https://ejs.co/
-
-**NODE**
-
-https://nodejs.org/en/docs/guides/getting-started-guide
-
-
-**MongoDB Guide**
-
-Creating and using the MongoDB
-https://www.mongodb.com/docs/manual/tutorial/getting-started/
-
-**CHATGPT**
-
-I used chatgpt to fix issues with my code. I made it a point not to ask it to make me code but just to fix my broken code. i even asked it to explain how he fixed it. i have to say this is one of the best ways of bugfixing i've found so far.
-
-https://openai.com/blog/chatgpt
 
 
 
