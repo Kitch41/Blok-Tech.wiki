@@ -77,14 +77,6 @@ besides prettier i also tried ESlint and used the settings based on my project.
 ![Edit Page](https://user-images.githubusercontent.com/91873549/227161879-80efb3d4-bfa4-4fe0-92ee-aa50061425c5.png)
 
 
-
-
-
-### Setup
-
-I wanted to show you what setup i used for my visual studio code aswell,
-
-
 ### License
 
 I used a MIT license since this one seemed most appropriate for the app i'm trying to make. and since its a school project i'm not concerned about people using my code for whatever purpose.
