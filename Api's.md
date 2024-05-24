@@ -1,6 +1,12 @@
 ## My API
 
-I decided to use a simple Steam Database APi for my Feature. I will explain why now,
+For my API's i need 2 different API's:
+* 1 WebAPI
+* 1 regular api
+
+After failing this project i came back to this project with a fresh look and now i see there are a few api's i can use.
+I did some research into Regular api's and which one i wanted to use. i ended up looking into Game API's. I want to show a few games on the page.
+For the webapi i decided to go with the intersection observer since it works well with the game api i chose.
 
 
 ## Research
