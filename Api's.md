@@ -11,10 +11,8 @@ For the webapi i decided to go with the intersection observer since it works wel
 
 ## Research
 
-I first researched a bit and looked into some open source api's without any drawbacks like an api key. i already had a little understanding on how to work with api's so it wasn't all that hard. i used [This](https://github.com/public-apis/public-apis) github to find some that were open source and fit my feature.
+I started looking for Api's on the publicapi's github. There i found a few api's but none that i needed. I started looking on the internet where i found the steamapi. This can list a lot of games a user owns. But after trying to get it to work it wouldn't give me an api key. After that i started looking for more api's until i ended at the igdb api. Its an api that can lookup a lot of information on games.
 
-After a little searching there were very few api's i could use in a profile editing page. so i decided i would look for something on the profile page instead. then i found an api which looks into your steam profile and pulls all sorts of data from that.
-with this i coded it so that it would display my own steam username into my website through an api.
 
 ## Other Api's
 
