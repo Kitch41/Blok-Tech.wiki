@@ -13,6 +13,8 @@ For the webapi i decided to go with the intersection observer since it works wel
 
 I started looking for Api's on the publicapi's github. There i found a few api's but none that i needed. I started looking on the internet where i found the steamapi. This can list a lot of games a user owns. But after trying to get it to work it wouldn't give me an api key. After that i started looking for more api's until i ended at the igdb api. Its an api that can lookup a lot of information on games.
 
+Out of the few possible api's the IGDB api is the best. The Steam list api needs a key and i wasn't able to get that. The igdb api does come with a few quirks. But i managed to get through them by using postman to test the calls. after a while the api gave me 10 items with the highest rating
+
 
 ## Other Api's
 
