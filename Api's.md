@@ -15,6 +15,11 @@ I started looking for Api's on the publicapi's github. There i found a few api's
 
 Out of the few possible api's the IGDB api is the best. The Steam list api needs a key and i wasn't able to get that. The igdb api does come with a few quirks. But i managed to get through them by using postman to test the calls. after a while the api gave me 10 items with the highest rating
 
+## How it works
+
+The IGDB API works a little complicated. You have to first get an auth key by calling this api:
+
+
 ## Conclusion
 
 I decided to go with the [IGDB](https://www.igdb.com/api) API. It is an extensive api with covers as well as many other game details.
