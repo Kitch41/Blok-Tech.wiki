@@ -19,6 +19,51 @@ Out of the few possible api's the IGDB api is the best. The Steam list api needs
 
 The IGDB API works a little complicated. You have to first get an auth key by calling this api:
 
+POST: https://id.twitch.tv/oauth2/token?client_id=abcdefg12345&client_secret=hijklmn67890&grant_type=client_credentials
+
+Then you can use that token to call the database and request things in the header. Like title, description and other things. The thing that makes this database a little hard is the fact you have to call a different api to get the cover images of each item. so i had to get a little creative with this.
+
+```javascript
+async function fetchGames(apiKey, clientId, offset, limit) {
+  const gamesResponse = await fetch('https://api.igdb.com/v4/games', {
+    method: 'POST',
+    headers: {
+      'Client-ID': clientId,
+      'Authorization': `Bearer ${apiKey}`,
+      'Content-Type': 'text/plain'
+    },
+    body: `fields name,rating,cover,summary; sort rating desc; limit ${limit}; offset ${offset};`
+  });
+  const games = await gamesResponse.json();
+
+  const coverIds = games.map(game => game.cover).filter(id => id != null);
+
+  const coversResponse = await fetch('https://api.igdb.com/v4/covers', {
+    method: 'POST',
+    headers: {
+      'Client-ID': clientId,
+      'Authorization': `Bearer ${apiKey}`,
+      'Content-Type': 'text/plain'
+    },
+    body: `fields url; where id = (${coverIds.join(',')});`
+  });
+  const covers = await coversResponse.json();
+
+  const coverMap = covers.reduce((acc, cover) => {
+    acc[cover.id] = cover.url;
+    return acc;
+  }, {});
+
+  return games.map(game => {
+    if (game.cover) {
+      game.coverUrl = coverMap[game.cover];
+    }
+    return game;
+  });
+}
+```
+
+For this code i had to use chatgpt to connect the game to the cover since i'm not good enough yet to use map and reduce this efficiently.
 
 ## Conclusion
 
