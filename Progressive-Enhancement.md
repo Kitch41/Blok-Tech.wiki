@@ -9,3 +9,5 @@ Still i looked into what proper progressive enhancement looked like but there wa
 
 I hardcoded an error into html so whenever the javascript file would fail it would instantly fallback onto the default html and display the error message.
 This shouldn't happen very often but i had to use progressive enhancement so its a nice addition to my app.
+
+I also used a webapi called intersection observer to dynamically load more data if you scroll. this way the page doesnt need to load a lot of images and text all at once. This reduces the load on the users devices.
