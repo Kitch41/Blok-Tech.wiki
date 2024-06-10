@@ -147,12 +147,6 @@ For this code i had to use chatgpt to connect the game to the cover since i'm no
 The intersection observer that i used is very simple to understand. It makes you able to perfom an Javascript action whenever a certain element comes into view on your webpage. I used this to load new games when the last few games were on the screen. This way i created a doomscrolling app with games.
 
 
-
-## Conclusion
-
-I decided to go with the [IGDB](https://www.igdb.com/api) API. It is an extensive api with covers as well as many other game details.
-
-
 ## Other Api's
 
 I looked into some other potential api's but decided not to use them afterwards. here are some:
@@ -162,3 +156,8 @@ I looked into some other potential api's but decided not to use them afterwards.
 * [Steam](https://steamcommunity.com/dev), Steam games database ( harder to use and requires API Key )
 
 The only API that came close to being the one i used was the steam API. This API works almost thesame as the one i used in the end but there were some differences. With that API i could show the stats of users on my website. In the end this didn't work because i got an error when trying to request an API Key. This went on for a few days in a row and then i decided to use the IGDB.
+
+## Conclusion
+
+I decided to go with the [IGDB](https://www.igdb.com/api) API. It is an extensive api with covers as well as many other game details. I chose this above the others is because it is easier to use and has more relevant data.
+
