@@ -157,6 +157,8 @@ I looked into some other potential api's but decided not to use them afterwards.
 
 The only API that came close to being the one i used was the steam API. This API works almost thesame as the one i used in the end but there were some differences. With that API i could show the stats of users on my website. In the end this didn't work because i got an error when trying to request an API Key. This went on for a few days in a row and then i decided to use the IGDB.
 
+As i am writing this wiki i tried using the steamApi again and now i did get access to the API Key. It doesn't matter since the API that i already used has almost the same functions as the steamAPI and i already have that one implemented.
+
 ## Conclusion
 
 I decided to go with the [IGDB](https://www.igdb.com/api) API. It is an extensive api with covers as well as many other game details. I chose this above the others is because it is easier to use and has more relevant data.
