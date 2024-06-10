@@ -17,6 +17,8 @@ Out of the few possible api's the IGDB api is the best. The Steam list api needs
 
 ## How it works
 
+### IGDB API
+
 The IGDB API works a little complicated. You have to first get an auth key by calling this api:
 
 POST: https://id.twitch.tv/oauth2/token?client_id=abcdefg12345&client_secret=hijklmn67890&grant_type=client_credentials
@@ -64,6 +66,79 @@ async function fetchGames(apiKey, clientId, offset, limit) {
 ```
 
 For this code i had to use chatgpt to connect the game to the cover since i'm not good enough yet to use map and reduce this efficiently.
+
+### Intersection Observer
+
+The intersection observer that i used is very simple to understand. It makes you able to perfom an Javascript action whenever a certain element comes into view on your webpage. I used this to load new games when the last few games were on the screen. This way i created a doomscrolling app with games.
+
+```Javascript
+    gamesButton.addEventListener('click', function () {
+        toggleTrigger(create);
+        document.body.classList.add('long');
+        gamesButton.classList.add('active');
+        overviewButton.classList.remove('active');
+        gamesContainer.classList.remove('hidden');
+        overviewContainer.classList.add('hidden');
+        observe();
+    });
+
+    function toggleTrigger(state) {
+        const loadMoreTrigger = document.getElementById('loadMoreTrigger');
+        if (state === create && !loadMoreTrigger) {
+            const newLoadMoreTrigger = document.createElement('div');
+            newLoadMoreTrigger.id = 'loadMoreTrigger';
+            const gamesContainer = document.getElementById('gamesContainer');
+            gamesContainer.insertAdjacentElement('afterend', newLoadMoreTrigger);
+        } else if (state === remove && loadMoreTrigger) {
+            loadMoreTrigger.remove();
+        }
+    }
+
+
+    function observe() {
+        // intersection observer
+        const observer = new IntersectionObserver(entries => {
+            if (entries[0].isIntersecting) {
+                loadMoreGames();
+            }
+        }, {
+            root: null,
+            rootMargin: '0px',
+            threshold: 1.0
+        });
+
+        // intersection observer observes if div is in view
+        observer.observe(document.querySelector('#loadMoreTrigger'));
+    }
+
+    async function loadMoreGames() {
+        try {
+            const response = await fetch(`/more-games?offset=${offset}&limit=10`);
+            const newGames = await response.json();
+            newGames.forEach(game => {
+                const truncatedSummary = game.summary.length > 200 ? game.summary.substring(0, 200) + '...' : game.summary;
+                const gameElement = document.createElement('div');
+                gameElement.classList.add('game');
+                gameElement.innerHTML = `
+              <img src="${game.coverUrl}" alt="${game.name} Cover" />
+              <div class="game-details">
+                <h2>${game.name}</h2>
+                <p>Rating: ${game.rating}</p>
+                <p>${truncatedSummary}</p>
+              </div>
+            `;
+                gamesContainer.appendChild(gameElement);
+            });
+            offset += 10; // Update the offset for the next batch of games
+        } catch (error) {
+            console.error('Error loading more games:', error);
+        }
+    }
+
+});
+
+```
+
 
 ## Conclusion
 
