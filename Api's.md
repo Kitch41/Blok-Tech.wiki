@@ -18,12 +18,6 @@ Out of the few possible api's the IGDB api is the best. The Steam list api needs
 ## How it works
 
 ### IGDB API
-
-The IGDB API works a little complicated. You have to first get an auth key by calling this api:
-
-POST: https://id.twitch.tv/oauth2/token?client_id=abcdefg12345&client_secret=hijklmn67890&grant_type=client_credentials
-
-Then you can use that token to call the database and request things in the header. Like title, description and other things. The thing that makes this database a little hard is the fact you have to call a different api to get the cover images of each item. so i had to get a little creative with this.
 <details>
 <summary>Show Code</summary>
 
@@ -68,11 +62,16 @@ async function fetchGames(apiKey, clientId, offset, limit) {
 ```
 </details>
 
+The IGDB API works a little complicated. You have to first get an auth key by calling this api:
+
+POST: https://id.twitch.tv/oauth2/token?client_id=abcdefg12345&client_secret=hijklmn67890&grant_type=client_credentials
+
+Then you can use that token to call the database and request things in the header. Like title, description and other things. The thing that makes this database a little hard is the fact you have to call a different api to get the cover images of each item. so i had to get a little creative with this.
+
+
 For this code i had to use chatgpt to connect the game to the cover since i'm not good enough yet to use map and reduce this efficiently.
 
 ### Intersection Observer
-
-The intersection observer that i used is very simple to understand. It makes you able to perfom an Javascript action whenever a certain element comes into view on your webpage. I used this to load new games when the last few games were on the screen. This way i created a doomscrolling app with games.
 
 <details><summary>Show Code</summary>
 
@@ -144,6 +143,10 @@ The intersection observer that i used is very simple to understand. It makes you
 
 ```
 </details>
+
+The intersection observer that i used is very simple to understand. It makes you able to perfom an Javascript action whenever a certain element comes into view on your webpage. I used this to load new games when the last few games were on the screen. This way i created a doomscrolling app with games.
+
+
 
 ## Conclusion
 
