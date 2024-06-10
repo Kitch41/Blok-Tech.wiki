@@ -77,3 +77,5 @@ I looked into some other potential api's but decided not to use them afterwards.
 * [Fortnite API](https://fortnitetracker.com/site-api), Fortnite Stats Database ( requires API Key )
 * [FREETOPLAY](https://www.freetogame.com/api-doc), Free-To-Play Games Database ( harder to use )
 * [Steam](https://steamcommunity.com/dev), Steam games database ( harder to use and requires API Key )
+
+The only API that came close to being the one i used was the steam API. This API works almost thesame as the one i used in the end but there were some differences. With that API i could show the stats of users on my website. In the end this didn't work because i got an error when trying to request an API Key. This went on for a few days in a row and then i decided to use the IGDB.
