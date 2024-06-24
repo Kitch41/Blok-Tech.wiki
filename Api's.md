@@ -155,9 +155,11 @@ I looked into some other potential api's but decided not to use them afterwards.
 * [FREETOPLAY](https://www.freetogame.com/api-doc), Free-To-Play Games Database ( harder to use )
 * [Steam](https://steamcommunity.com/dev), Steam games database ( harder to use and requires API Key )
 
-The only API that came close to being the one i used was the steam API. This API works almost thesame as the one i used in the end but there were some differences. With that API i could show the stats of users on my website. In the end this didn't work because i got an error when trying to request an API Key. This went on for a few days in a row and then i decided to use the IGDB.
+The one API that i got close to using was the steam Web API is a set of tools that lets developers interact with steam's features. It can access game details, user info, achievements, and leaderboards, which is really useful for making apps that show your game library.
 
-As i am writing this wiki i tried using the steamApi again and now i did get access to the API Key. It doesn't matter since the API that i already used has almost the same functions as the steamAPI and i already have that one implemented.
+When I first tried using the Steam API for my project, I got an error right away. It was super frustrating and I couldn’t figure out what was wrong. Since I was on a deadline, I decided to drop it and look for other solutions. Thats when i found my current API and this one was a lot easier to use.
+
+Looking back now, I see that the Steam API works fine. The initial error was just and error that went away with time it seems.
 
 ## Conclusion
 
