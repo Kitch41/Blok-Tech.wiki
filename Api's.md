@@ -146,6 +146,7 @@ For this code i had to use chatgpt to connect the game to the cover since i'm no
 
 The intersection observer that i used is very simple to understand. It makes you able to perfom an Javascript action whenever a certain element comes into view on your webpage. I used this to load new games when the last few games were on the screen. This way i created a doomscrolling app with games.
 
+At first i struggled a bit with the API since the items wouldn't load fast enough. I fixed this by moving the element up a bit and making the initial load of the amount of games a bit longer.
 
 ## Other Api's
 
