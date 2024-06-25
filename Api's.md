@@ -157,11 +157,11 @@ I looked into some other potential api's but decided not to use them afterwards.
 * [Steam](https://steamcommunity.com/dev), Steam games database ( harder to use and requires API Key )
 
 ### Steam API
-The one API that i got close to using was the steam Web API is a set of tools that lets developers interact with steam's features. It can access game details, user info, achievements, and leaderboards, which is really useful for making apps that show your game library.
+The one API that i got close to using was the steam Web API. It is a set of tools that lets developers interact with steam. It can access game details, user info, achievements, leaderboards and ofcourse library's which is really useful for making apps that show a users game library.
 
 When I first tried using the Steam API for my project, I got an error right away. It was super frustrating and I couldn’t figure out what was wrong. Since I was on a deadline, I decided to drop it and look for other solutions. Thats when i found my current API and this one was a lot easier to use.
 
-Looking back now, I see that the Steam API works fine. The initial error was just and error that went away with time it seems.
+Looking back now, I see that the Steam API works fine. The initial error was just an error that went away with time it seems. If i were to choose between the 2 API's i think i would've chosen the steam API since it is somewhat more extensive eventhough it is harder to use.
 
 ## Conclusion
 
